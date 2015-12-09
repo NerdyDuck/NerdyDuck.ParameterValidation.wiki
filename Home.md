@@ -9,6 +9,6 @@ This wiki is thought to provide information on the purpose of the **NerdyDuck.Pa
 - [Platforms & Packages](Platforms) - The programming platforms the libraries are available for, and how to get the libaries.
 - [How To Use](HowTo) - A brief manual on how to use the types of the project, with examples.
 - [Modifying the project](Develop) - Notes on the structure of the repository, the software prerequisites and initial steps to compile the project.
-- [Class reference](7f419cca-ce2c-b479-4979-ebbfd63c0b3d) - a reference of all types of the *desktop* version of the library.
-- [Version History](a6674c78-0cbf-4a8c-b30c-b50577859388)
+- [Class reference](a93dded0-aff4-8ac8-e3bf-b05d6ea396b2) - a reference of all types of the *desktop* version of the library.
+- [Version History](0e28eb7d-9c5b-4686-85ea-dc7dfdad924b)
 
