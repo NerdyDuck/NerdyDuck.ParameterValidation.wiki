@@ -3,7 +3,7 @@
 
 Gets the name of the property (e.g. field name) that should be displayed instead of <a href="8448ddb9-3f3f-338b-c9c6-0bdae8a95999">KeyProperty</a>. May be empty.
 
-**Namespace:**&nbsp;<a href="9a7ddbc6-f64e-ec80-8910-f703a2e77b3a">NerdyDuck.ParameterValidation.Constraints</a><br />**Assembly:**&nbsp;NerdyDuck.ParameterValidation (in NerdyDuck.ParameterValidation.dll) Version: 1.0.1.0 (1.0.1.0)
+**Namespace:**&nbsp;<a href="9a7ddbc6-f64e-ec80-8910-f703a2e77b3a">NerdyDuck.ParameterValidation.Constraints</a><br />**Assembly:**&nbsp;NerdyDuck.ParameterValidation (in NerdyDuck.ParameterValidation.dll) Version: 1.0.0.0 (1.0.0.0)
 
 ## Syntax
 

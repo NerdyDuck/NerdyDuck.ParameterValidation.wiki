@@ -3,7 +3,7 @@
 
 Gets the options to apply when evaluating the <a href="430ff2a3-efa6-dd89-3d12-b4741fcb6710">RegularExpression</a>.
 
-**Namespace:**&nbsp;<a href="9a7ddbc6-f64e-ec80-8910-f703a2e77b3a">NerdyDuck.ParameterValidation.Constraints</a><br />**Assembly:**&nbsp;NerdyDuck.ParameterValidation (in NerdyDuck.ParameterValidation.dll) Version: 1.0.1.0 (1.0.1.0)
+**Namespace:**&nbsp;<a href="9a7ddbc6-f64e-ec80-8910-f703a2e77b3a">NerdyDuck.ParameterValidation.Constraints</a><br />**Assembly:**&nbsp;NerdyDuck.ParameterValidation (in NerdyDuck.ParameterValidation.dll) Version: 1.0.0.0 (1.0.0.0)
 
 ## Syntax
 

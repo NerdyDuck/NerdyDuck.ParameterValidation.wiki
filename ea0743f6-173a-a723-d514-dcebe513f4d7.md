@@ -3,7 +3,7 @@
 
 Sets the parameters that the <a href="40f312a6-0626-72a6-c722-3500960e3c10">Constraint</a> requires to work.
 
-**Namespace:**&nbsp;<a href="9a7ddbc6-f64e-ec80-8910-f703a2e77b3a">NerdyDuck.ParameterValidation.Constraints</a><br />**Assembly:**&nbsp;NerdyDuck.ParameterValidation (in NerdyDuck.ParameterValidation.dll) Version: 1.0.1.0 (1.0.1.0)
+**Namespace:**&nbsp;<a href="9a7ddbc6-f64e-ec80-8910-f703a2e77b3a">NerdyDuck.ParameterValidation.Constraints</a><br />**Assembly:**&nbsp;NerdyDuck.ParameterValidation (in NerdyDuck.ParameterValidation.dll) Version: 1.0.0.0 (1.0.0.0)
 
 ## Syntax
 
